@@ -10,6 +10,7 @@
 | PC4    | 192.168.1.14     | 255.255.255.0     |        |
 
 ### 3.2 Screenshot of IP Configuration Page
-```
-images/ip-config-pc0.png
-```
+
+<img width="674" height="649" alt="image" src="https://github.com/user-attachments/assets/f6cb5482-3cb5-475d-99e5-74db30a147f6" />
+
+
